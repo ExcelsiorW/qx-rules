@@ -1,0 +1,106 @@
+# NAME: Ai Rules (Trimmed for VPS)
+# BASED ON: ddgksf2013 Ai.yaml (2026-09-30版)
+# CHANGES: 移除 amazonaws.com / googleapis.com(整段) / googleusercontent.com /
+#          cloudflare.com / stripe.com / auth0.com / segment.io / sentry.io /
+#          intercom.io / launchdarkly.com / algolia.net / identrust.com /
+#          wp.com / facebook.com / fbcdn.net / meta.com / atmeta.com 等宽后缀,
+#          这些域名不再走VPS,回落至兜底分流(机场)或被广告规则按跟踪器处理
+# FORMAT: Quantumult X 原生格式
+
+# > ChatGPT / OpenAI 核心
+host-suffix,openai.com
+host-suffix,chatgpt.com
+host-suffix,oaistatic.com
+host-suffix,oaiusercontent.com
+host-suffix,ai.com
+host-suffix,sora.com
+host-suffix,chat.com
+host-suffix,arkoselabs.com
+host-suffix,statsigapi.net
+host-suffix,featuregates.org
+host,api.statsig.com
+host,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+host,openaicomproductionae4b.blob.core.windows.net
+host,production-openaicom-storage.azureedge.net
+host,openaiapi-site.azureedge.net
+host-suffix,livekit.cloud
+host-suffix,livekit.net
+host-suffix,imgix.net
+
+# > Anthropic / Claude
+host-suffix,anthropic.com
+host-suffix,claude.ai
+host-suffix,claude.com
+host-suffix,claudeusercontent.com
+
+# > Google AI (Gemini / NotebookLM / Colab) — 精确域名,非整段googleapis
+host,ai.google.dev
+host,makersuite.google.com
+host,generativelanguage.googleapis.com
+host,cloudaicompanion.googleapis.com
+host,proactivebackend-pa.googleapis.com
+host-suffix,gemini.google.com
+host-suffix,deepmind.com
+host-suffix,deepmind.google
+host-suffix,generativeai.google
+host-suffix,notebooklm.google
+host-suffix,notebooklm.google.com
+host-suffix,colab.google.com
+host-suffix,colab.research.google.com
+
+# > Microsoft Copilot (仅AI相关,不含www.bing.com等通用域名)
+host,copilot.microsoft.com
+host,sydney.bing.com
+host,services.bingapis.com
+host,gateway.bingviz.microsoft.net
+host,gateway.bingviz.microsoftapp.net
+host-suffix,api.microsoftapp.net
+host-suffix,bing-shopping.microsoft-falcon.io
+host-suffix,edgeservices.bing.com
+
+# > xAI / Grok
+host-suffix,x.ai
+host-suffix,grok.com
+host-keyword,grok
+
+# > Perplexity
+host-suffix,perplexity.ai
+host-suffix,perplexity.com
+host-suffix,pplx.ai
+host,pplx-res.cloudinary.com
+
+# > Poe
+host-suffix,poe.com
+host-suffix,poecdn.net
+
+# > Midjourney
+host-suffix,midjourney.com
+
+# > Cursor
+host-suffix,cursor.sh
+host-suffix,cursor.com
+host-suffix,cursor-cdn.com
+host-suffix,cursorapi.com
+host-suffix,cursorvm.com
+
+# > Dify
+host-suffix,dify.ai
+
+# > JetBrains AI
+host-suffix,grazie.ai
+
+# > Mistral
+host-suffix,mistral.ai
+
+# > Hugging Face
+host-suffix,huggingface.co
+host-suffix,hf.co
+host-suffix,hf.space
+
+# > Manus
+host-suffix,manus.im
+host-suffix,manuscdn.com
+
+# > Muse AI
+host-suffix,muse.ai
+host,production.museai.com
