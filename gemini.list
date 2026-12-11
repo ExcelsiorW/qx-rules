@@ -1,0 +1,44 @@
+# NAME: Gemini / Google AI (Self-hosted)
+# BASED ON: blackmatrix7 Gemini.list (2025-06-06) + ddgksf2013 Ai.yaml 的 Google AI 段
+# WHY:  上游 Gemini.list 缺 NotebookLM 与 Gemini Code Assist;这些域名若落进 ai.list
+#       就会被 force-policy 拉去 VPS,而 VPS 出口被 Google 判为机房 IP,Gemini 报地区不支持
+# USAGE: 本文件必须排在 Ai-All-In-One 之前,force-policy=Google
+# FORMAT: Quantumult X 原生格式
+
+# > Gemini 网页 / App
+host-suffix,gemini.google.com
+host-suffix,bard.google.com
+host,alkalimakersuite-pa.clients6.google.com
+host-suffix,apis.google.com
+host-suffix,proactivebackend-pa.googleapis.com
+
+# > Gemini API / AI Studio
+host,generativelanguage.googleapis.com
+host,ai.google.dev
+host,makersuite.google.com
+host,aistudio.google.com
+host-suffix,generativeai.google
+
+# > NotebookLM
+host-suffix,notebooklm.google
+host-suffix,notebooklm.google.com
+host-suffix,notebook.google
+host-suffix,notebook.google.com
+
+# > Gemini Code Assist / Cloud AI Companion
+host,cloudaicompanion.googleapis.com
+host,cloudcode-pa.googleapis.com
+host,daily-cloudcode-pa.googleapis.com
+host,daily-cloudcode-pa.sandbox.googleapis.com
+host,autopush-cloudcode-pa.sandbox.googleapis.com
+
+# > Vertex AI / Agent Builder
+host-keyword,aiplatform.googleapis.com
+host,discoveryengine.googleapis.com
+
+# > Google Labs / DeepMind / Colab
+host-suffix,labs.google
+host-suffix,deepmind.com
+host-suffix,deepmind.google
+host-keyword,colab
+host-keyword,developerprofiles
